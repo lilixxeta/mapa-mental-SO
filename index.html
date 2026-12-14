@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sistemes operatius — mapa mental</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; width: 100%; height: 100%; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      background: #fff7fb;
+      color: #24202a;
+      overflow: hidden;
+    }
+    header {
+      height: 58px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 0 18px;
+      background: #fff;
+      border-bottom: 1px solid #f3cfe2;
+    }
+    header strong { color: #be2676; font-size: 15px; }
+    header span { color: #6b6470; font-size: 12px; }
+    #map { height: calc(100% - 58px); width: 100%; }
+    .markmap { width: 100%; height: 100%; }
+    .markmap > svg { width: 100%; height: 100%; }
+    @media (max-width: 600px) {
+      header { height: 52px; padding: 0 12px; }
+      header span { display: none; }
+      #map { height: calc(100% - 52px); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>SISTEMES OPERATIUS</strong>
+    <span>Arrossega per moure · Roda del ratolí per ampliar · Clica les branques per desplegar o plegar</span>
+  </header>
+  <main id="map">
+    <div class="markmap">
+      <script type="text/template">
+---
+title: SISTEMES OPERATIUS
+markmap:
+  color: ["#ec4899"]
+  colorFreezeLevel: 5
+  initialExpandLevel: 2
+  maxWidth: 300
+  spacingHorizontal: 100
+  spacingVertical: 8
+  layout: two-sided
+---
+
+# **1. DEBIAN**
+
+## DEBIAN
+
+- Creat el 1993
+- Creador: Ian Murdock
+- **Origen:** Va ser creat com un projecte de programari lliure basat en Linux. El seu objectiu era desenvolupar un sistema operatiu gratuït, estable i accessible per a tothom.
+- **Llicència:** Programari lliure i de codi obert. Es pot utilitzar, modificar i distribuir.
+
+## VERSIONS
+
+### Debian 1.1 – Buzz (1996)
+
+- Va ser una de les primeres versions oficials amb nom propi.
+- Incorporava 474 paquets de programes.
+- Va començar a utilitzar el format ELF, que permetia executar els programes de manera més moderna.
+- Va millorar l'organització i la instal·lació dels programes.
+
+### Debian 2.2 – Potato (2000)
+
+- Va incorporar compatibilitat amb processadors PowerPC i ARM.
+- Va ampliar molt la quantitat de programes disponibles.
+- Va millorar el funcionament en diferents tipus d'ordinadors.
+
+### Debian 3.0 – Woody (2002)
+
+- Va afegir compatibilitat amb més tipus d'ordinadors.
+- Va incorporar KDE, un entorn gràfic que permetia controlar l'ordinador amb finestres, icones i menús.
+- Va ampliar les eines de seguretat i protecció de dades.
+
+### Debian 10 – Buster (2019)
+
+- Va millorar la seguretat del sistema.
+- Va incorporar versions més modernes dels programes.
+- Va millorar la compatibilitat amb diferents components de l'ordinador.
+- Va utilitzar noves tecnologies per protegir les dades i les connexions.
+
+### Debian 12 – Bookworm (2023)
+
+- Va actualitzar molts programes i aplicacions.
+- Va millorar la compatibilitat amb ordinadors moderns.
+- Va incorporar més controladors per facilitar el funcionament de targetes gràfiques, xarxes i altres components.
+- Va millorar les eines d'administració i seguretat.
+
+### Debian 13 – Trixie (2025)
+
+- Va incorporar versions més actualitzades dels programes.
+- Va millorar el suport per a nous processadors i ordinadors.
+- Va ampliar la compatibilitat amb diferents arquitectures.
+- Va actualitzar les eines de gestió i protecció del sistema.
+
+- **Actualitat:** Debian continua existint. La versió 13 és la versió estable actual.
+- **Debian+3**
+
+# **2. UBUNTU**
+
+## UBUNTU
+
+- Creat el 2004
+- Desenvolupat per Canonical
+- **Origen:** Ubuntu deriva directament de Debian. Es va crear amb la intenció de fer Linux més fàcil d'utilitzar, especialment per a persones que no tenien gaire experiència informàtica.
+- **Llicència:** Principalment programari lliure i de codi obert, encara que inclou alguns components propietaris.
+
+## VERSIONS
+
+### Ubuntu 4.10 – Warty Warthog (2004)
+
+- Va ser la primera versió d'Ubuntu.
+- Va introduir una instal·lació més senzilla i accessible.
+- Incorporava un escriptori gràfic fàcil d'utilitzar.
+- Permetia navegar per Internet, gestionar arxius i instal·lar programes.
+- Va començar a oferir actualitzacions periòdiques.
+
+### Ubuntu 8.04 – Hardy Heron (2008)
+
+- Va millorar el funcionament i l'estabilitat del sistema.
+- Va incorporar millores en la connexió a Internet i les xarxes Wi-Fi.
+- Va facilitar la instal·lació de programes.
+- Va millorar la compatibilitat amb impressores i altres perifèrics.
+- Va ser una versió LTS, és a dir, amb suport i actualitzacions durant més temps.
+
+### Ubuntu 16.04 – Xenial Xerus (2016)
+
+- Va millorar el funcionament en ordinadors i servidors.
+- Va incorporar noves eines per gestionar discos i emmagatzematge.
+- Va millorar la seguretat i la instal·lació d'aplicacions.
+- Va introduir el format Snap, que facilita la instal·lació i actualització de programes.
+
+### Ubuntu 20.04 – Focal Fossa (2020)
+
+- Va renovar alguns elements de l'escriptori.
+- Va millorar la velocitat d'inici i el rendiment general.
+- Va incorporar millores en la seguretat i el reconeixement d'empremtes en dispositius compatibles.
+- Va actualitzar les aplicacions principals.
+- Va millorar el funcionament en ordinadors i servidors.
+
+### Ubuntu 24.04 – Noble Numbat (2024)
+
+- Va incorporar una versió més moderna de l'entorn gràfic GNOME.
+- Va millorar la gestió de les finestres i l'escriptori.
+- Va actualitzar les eines de configuració del sistema.
+- Va millorar la seguretat i el suport per a processadors moderns.
+- Va incorporar millores en la instal·lació i administració d'aplicacions.
+
+### Ubuntu 26.04 – Resolute Raccoon (2026)
+
+- Va incorporar noves versions dels programes i eines del sistema.
+- Va actualitzar l'entorn gràfic i les funcions de l'escriptori.
+- Va millorar la compatibilitat amb maquinari recent.
+- Va incorporar actualitzacions de seguretat i millores de funcionament.
+
+- **Actualitat:** Ubuntu continua existint. Les versions LTS ofereixen suport durant més temps que les versions normals.
+- **Ubuntu+1**
+
+# **3. macOS**
+
+## macOS
+
+- Creat el 2001
+- Desenvolupat per Apple
+- **Origen:** macOS prové de NeXTSTEP, un sistema operatiu desenvolupat per l'empresa NeXT, fundada per Steve Jobs. També utilitza tecnologies basades en Unix i BSD. Apple el va desenvolupar per als seus ordinadors Mac.
+- **Llicència:** Programari propietari. El seu codi no es pot modificar ni distribuir lliurement, tot i que incorpora alguns components de codi obert.
+
+## VERSIONS
+
+### Mac OS X 10.0 – Cheetah (2001)
+
+- Va ser la primera versió de la nova generació del sistema operatiu Mac.
+- Va introduir una interfície gràfica anomenada Aqua, amb finestres, icones i menús.
+- Va incorporar el Dock, una barra per obrir aplicacions ràpidament.
+- Va millorar la gestió dels arxius amb el Finder.
+- Va incorporar eines per reproduir música, vídeos i treballar amb documents.
+- Va establir les bases de les versions modernes de macOS.
+
+### Mac OS X 10.4 – Tiger (2005)
+
+- Va incorporar Spotlight, un cercador que permet trobar documents, aplicacions i altres arxius ràpidament.
+- Va introduir Dashboard, que permetia utilitzar petits accessoris com calculadores, rellotges i calendaris.
+- Va millorar la velocitat i el funcionament general.
+- Va incorporar noves eines per facilitar l'accessibilitat.
+- Va millorar la compatibilitat amb diferents dispositius.
+
+### OS X 10.8 – Mountain Lion (2012)
+
+- Va incorporar el Centre de notificacions, que mostra avisos de les aplicacions.
+- Va millorar la integració amb iCloud per sincronitzar documents i altres dades.
+- Va incorporar aplicacions com Recordatoris i Notes.
+- Va millorar la comunicació entre dispositius Apple.
+- Va afegir més funcions de seguretat.
+
+### macOS Sierra (2016)
+
+- Va canviar el nom del sistema de OS X a macOS.
+- Va incorporar Siri, l'assistent de veu d'Apple.
+- Va permetre desbloquejar l'ordinador amb l'Apple Watch.
+- Va millorar la sincronització d'arxius amb iCloud.
+- Va incorporar una funció per optimitzar l'espai d'emmagatzematge i eliminar arxius que ja no es necessitaven.
+
+### macOS Catalina (2019)
+
+- Va eliminar el suport per a aplicacions de 32 bits, fent que només funcionessin les de 64 bits.
+- Va substituir iTunes per tres aplicacions: Música, Podcasts i TV.
+- Va incorporar Sidecar, que permet utilitzar un iPad com a segona pantalla del Mac.
+- Va millorar les funcions de seguretat i privacitat.
+- Va introduir el control per veu per facilitar l'ús de l'ordinador.
+
+### macOS Big Sur (2020)
+
+- Va renovar completament el disseny de l'escriptori, les icones i les finestres.
+- Va incorporar un Centre de control per gestionar ràpidament el Wi-Fi, el Bluetooth, la brillantor i altres opcions.
+- Va millorar el navegador Safari, fent-lo més ràpid i segur.
+- Va introduir compatibilitat amb els processadors Apple Silicon (M1).
+- Va millorar el funcionament de les aplicacions i la connexió amb altres dispositius Apple.
+
+### macOS Sequoia (2024)
+
+- Va incorporar la possibilitat de controlar l'iPhone des de la pantalla del Mac.
+- Va introduir una funció per organitzar automàticament les finestres i dividir la pantalla.
+- Va millorar la gestió de contrasenyes amb una aplicació pròpia.
+- Va incorporar noves funcions de videoconferència.
+- Va millorar la integració entre els dispositius Apple.
+
+### macOS Tahoe (2025)
+
+- Va introduir un nou disseny visual anomenat Liquid Glass, amb elements transparents.
+- Va renovar les icones, els menús i el Centre de control.
+- Va millorar la integració entre l'iPhone i el Mac.
+- Va incorporar noves funcions relacionades amb Apple Intelligence.
+- Va millorar les opcions de personalització de l'escriptori.
+
+### macOS 27 – Golden Gate (2026)
+
+- Va continuar renovant les funcions del sistema.
+- Va incorporar millores de seguretat i rendiment.
+- Va actualitzar les aplicacions i les eines d'Apple.
+- Va millorar la compatibilitat amb els ordinadors Mac més recents.
+
+# **4. WINDOWS**
+
+## WINDOWS
+
+- Creat el 1985.
+- Desenvolupat per Microsoft.
+- **Origen:** Windows va ser creat per Microsoft i inicialment funcionava sobre MS-DOS, un sistema operatiu basat en línies de comandos. Amb el temps, va evolucionar fins a convertir-se en un sistema operatiu independent, amb una interfície gràfica pròpia.
+- **Llicència:** Programari propietari. El seu codi font no és públic ni es pot modificar o distribuir lliurement. Cal disposar d'una llicència per utilitzar les versions comercials.
+
+## VERSIONS
+
+### Windows 1.0 (1985)
+
+- Va ser la primera versió i va introduir finestres, icones i menús.
+- Funcionava sobre MS-DOS i facilitava l'ús del ratolí.
+
+### Windows 3.1 (1992)
+
+- Va millorar els tipus de lletra, els colors i la gestió de programes.
+- Va incorporar jocs i va ajudar a popularitzar els ordinadors personals.
+
+### Windows 95 (1995)
+
+- Va incorporar el menú Inici i la barra de tasques.
+- Va afegir l'Explorador i millores per a Internet i perifèrics.
+
+### Windows 98 (1998)
+
+- Va millorar Internet i la compatibilitat amb dispositius USB.
+- Va facilitar la gestió de discos i la instal·lació de perifèrics.
+
+### Windows XP (2001)
+
+- Va unir les versions domèstiques i professionals i va millorar l'estabilitat.
+- Va incorporar la Restauració del sistema i millores de xarxa i seguretat.
+
+### Windows Vista (2007)
+
+- Va introduir el disseny Aero i les finestres transparents.
+- Va millorar la seguretat amb l'UAC i Windows Defender.
+
+### Windows 7 (2009)
+
+- Va millorar el rendiment i va renovar la barra de tasques.
+- Va incorporar Aero Snap i millores de compatibilitat i xarxa.
+
+### Windows 8 (2012)
+
+- Va incorporar una interfície amb rajoles pensada per a ordinadors i tauletes.
+- Va millorar les pantalles tàctils, l'arrencada i el Windows Store.
+
+### Windows 10 (2015)
+
+- Va recuperar el menú Inici i va incorporar Microsoft Edge i escriptoris virtuals.
+- Va afegir Windows Hello i millores de seguretat i compatibilitat.
+- El suport general va finalitzar el 14 d'octubre de 2025.
+
+### Windows 11 (2021)
+
+- Va renovar el disseny i situar el menú Inici al centre.
+- Va incorporar Snap Layouts i millores de seguretat i videojocs.
+      </script>
+    </div>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/markmap-autoloader@0.18"></script>
+</body>
+</html>
